@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PrashantMaurya007/PrashantMaurya007/main/header.svg" alt="Prashant Maurya — Engineering student building AI systems, 3D web experiences, and applied machine learning projects" width="100%" />
+  <img src="https://raw.githubusercontent.com/PrashantMaurya007/PrashantMaurya007/main/header.svg" alt="Prashant Maurya — Engineering student building AI systems, with an animated atom featuring orbiting electrons and a nucleus" width="100%" />
 </p>
 
 <p align="center">
