@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:155e75&height=200&section=header&text=Prashant%20Maurya&fontSize=48&fontColor=f8fafc&animation=fadeIn&desc=Engineering%20Student%20%7C%20AI%20%26%203D%20Web%20Systems&descAlignY=68&descSize=16" alt="Prashant Maurya — Engineering Student building AI and 3D web systems" width="100%" />
+  <img src="https://raw.githubusercontent.com/PrashantMaurya007/PrashantMaurya007/main/header.svg" alt="Prashant Maurya — Engineering student building AI systems, 3D web experiences, and applied machine learning projects" width="100%" />
 </p>
 
 <p align="center">

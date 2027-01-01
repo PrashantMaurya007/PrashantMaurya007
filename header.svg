@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
+  <title id="title">Prashant Maurya</title>
+  <desc id="description">Engineering student building AI systems, 3D web experiences, and applied machine learning projects.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="1" stop-color="#101b31"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="heading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1000" height="320" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="320" fill="url(#background)"/>
+    <rect width="1000" height="320" fill="url(#grid)"/>
+    <circle cx="850" cy="145" r="290" fill="url(#glow)"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <rect x="54" y="46" width="274" height="34" rx="17" fill="#0f2438" stroke="#38bdf8" stroke-opacity=".3"/>
+      <circle cx="73" cy="63" r="4" fill="#2dd4bf"/>
+      <text x="88" y="68" font-size="12" letter-spacing="1.1" fill="#bae6fd">ENGINEERING STUDENT · BUILDING</text>
+
+      <text x="52" y="155" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-2.5" fill="url(#heading)">Prashant Maurya</text>
+      <text x="56" y="200" font-size="17" fill="#94a3b8">AI systems  <tspan fill="#2dd4bf">/</tspan>  3D web  <tspan fill="#2dd4bf">/</tspan>  applied ML</text>
+      <text x="56" y="260" font-size="14" fill="#64748b">$ <tspan fill="#38bdf8">build</tspan><tspan fill="#cbd5e1"> ideas into useful things</tspan><tspan fill="#2dd4bf">_</tspan></text>
+    </g>
+
+    <g transform="translate(704 63)">
+      <rect width="242" height="194" rx="16" fill="#0b1423" fill-opacity=".92" stroke="#94a3b8" stroke-opacity=".2"/>
+      <path d="M0 43H242" stroke="#94a3b8" stroke-opacity=".16"/>
+      <circle cx="22" cy="22" r="4" fill="#fb7185"/>
+      <circle cx="37" cy="22" r="4" fill="#fbbf24"/>
+      <circle cx="52" cy="22" r="4" fill="#34d399"/>
+      <text x="218" y="26" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">/workspace</text>
+
+      <g transform="translate(22 66)" fill="none" stroke="url(#accent)" stroke-width="2">
+        <path d="M34 0 66 18 34 36 2 18Z"/>
+        <path d="M2 18v36l32 18V36M66 18v36L34 72"/>
+        <path d="m18 9 32 18M34 36v36"/>
+      </g>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+        <text x="116" y="93" fill="#e2e8f0">AI + data</text>
+        <text x="116" y="119" fill="#94a3b8">3D experiences</text>
+        <text x="116" y="145" fill="#94a3b8">careful engineering</text>
+      </g>
+      <path d="M22 164H220" stroke="#94a3b8" stroke-opacity=".12"/>
+      <text x="22" y="182" font-family="ui-monospace, monospace" font-size="10" fill="#2dd4bf">READY TO BUILD</text>
+    </g>
+
+    <rect x=".5" y=".5" width="999" height="319" rx="21.5" fill="none" stroke="#94a3b8" stroke-opacity=".18"/>
+  </g>
+</svg>
