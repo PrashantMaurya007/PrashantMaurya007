@@ -1,61 +1,47 @@
-## Hi there 👋
-
-<!--<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Prashant Maurya, engineering student building machine learning services and full-stack TypeScript apps" src="./assets/banner-light.svg" width="100%">
-  </picture>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:155e75&height=200&section=header&text=Prashant%20Maurya&fontSize=48&fontColor=f8fafc&animation=fadeIn&desc=Engineering%20Student%20%7C%20AI%20%26%203D%20Web%20Systems&descAlignY=68&descSize=16" alt="Prashant Maurya — Engineering Student building AI and 3D web systems" width="100%" />
 </p>
 
-Engineering student building machine-learning services and full-stack TypeScript apps. I care about the decision a model makes, the API around it, and whether someone else can run the project.
+<p align="center">
+  <a href="https://github.com/PrashantMaurya007?tab=followers"><img src="https://img.shields.io/github/followers/PrashantMaurya007?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
+  &nbsp;
+  <a href="https://github.com/PrashantMaurya007?tab=repositories"><img src="https://img.shields.io/github/stars/PrashantMaurya007?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars" /></a>
+</p>
 
-**If you have two minutes:** open [Payment Fraud Detection](https://github.com/PrashantMaurya007/Payment_Fraud_Detection), then [GeM Compliance Platform](https://github.com/PrashantMaurya007/Gem_Compliance_Platform).
+# 👋 Hi, I'm Prashant
 
-Open to software and AI internship conversations. Email [mauryaprashant0007@gmail.com](mailto:mauryaprashant0007@gmail.com).
+I'm an engineering student building high-performance 3D web systems, AI tools, machine-learning projects, and algorithmic scripts. I enjoy taking a project from the underlying model or idea through to a usable application.
 
-## Selected work
+I'm open to software and AI internship conversations. Reach me at [email](mailto:mauryaprashant0007@gmail.com) or find me on [Devpost](https://devpost.com/mauryaprashant0007).
 
-| Project | What it is | Stack |
+## 🚀 Selected projects
+
+| Project | What it does | Built with |
 | --- | --- | --- |
-| [Payment Fraud Detection](https://github.com/PrashantMaurya007/Payment_Fraud_Detection) | Cost-sensitive fraud scorer on synthetic payments. Chooses a threshold from simulated dollar cost, not raw accuracy, and serves decisions from FastAPI. | Python, LightGBM, scikit-learn, FastAPI |
-| [GeM Compliance Platform](https://github.com/PrashantMaurya007/Gem_Compliance_Platform) | Checks GST, Udyam, and EPFO certificates from bid PDFs, then returns one compliance verdict. Gemini extraction with a regex fallback, mock registries, tests, and Docker. | Python, FastAPI, PyMuPDF, pytest, Docker |
-| [Chess](https://github.com/PrashantMaurya007/Chess) | Multiplayer chess with a React client and a WebSocket game server. Move rules run through chess.js. | TypeScript, React, Vite, ws, chess.js |
-| [ASCII Studio](https://github.com/PrashantMaurya007/ascii-studio) | Turns an image into ASCII art from a browser page or a Python CLI. Width, character set, and invert are adjustable. | Python, Pillow, HTML |
+| 💳 [**Payment Fraud Detection**](https://github.com/PrashantMaurya007/Payment_Fraud_Detection) | Cost-sensitive fraud scoring on synthetic payment data, with a threshold chosen from simulated dollar cost and decisions served through an API. | Python · LightGBM · scikit-learn · FastAPI |
+| 📄 [**GeM Compliance Platform**](https://github.com/PrashantMaurya007/Gem_Compliance_Platform) | Extracts GST, Udyam, and EPFO certificate data from bid PDFs and returns a compliance verdict. | Python · FastAPI · PyMuPDF · pytest |
+| ♟️ [**Chess**](https://github.com/PrashantMaurya007/Chess) | Multiplayer chess with a React client and WebSocket game server. | TypeScript · React · Vite · chess.js |
+| 🖼️ [**ASCII Studio**](https://github.com/PrashantMaurya007/ascii-studio) | Converts images to adjustable ASCII art in the browser or from a Python CLI. | Python · Pillow · HTML |
+| 🤖 [**MiniGPT**](https://github.com/PrashantMaurya007/mini-gpt) | A study implementation of a GPT-style language model. | Python |
 
-More builds: [Excalidraw-style monorepo](https://github.com/PrashantMaurya007/Excelidraw-clone) with a web app, HTTP API, and WebSocket backend, and [MiniGPT](https://github.com/PrashantMaurya007/mini-gpt), a study implementation of a GPT-style model inspired by Andrej Karpathy’s nanoGPT.
+More builds: [Excalidraw-style monorepo](https://github.com/PrashantMaurya007/Excelidraw-clone) · [LeetCode solutions in C++](https://github.com/PrashantMaurya007/LeetCode)
 
-## Practice
+## 🧰 Toolbox
 
-[LeetCode in C++](https://github.com/PrashantMaurya007/LeetCode): 87 solved in that repo — 29 easy, 47 medium, 11 hard. Arrays, trees, graphs, heaps, and design problems.
+[![Python, FastAPI, PyTorch, LightGBM, TypeScript, React, Node.js, C++, Docker](https://skillicons.dev/icons?i=python,fastapi,pytorch,ts,react,nodejs,cpp,docker&perline=8)](https://skillicons.dev)
 
-## Stack I actually use in these repos
+## 📊 GitHub activity
 
-`Python` · `FastAPI` · `PyTorch` · `LightGBM` · `TypeScript` · `React` · `Node.js` · `WebSocket` · `C++` · `Docker` · `pytest`
-
-## How I like a repo to read
-
-A visitor should see the problem, how to run it, and the limit of the result. The fraud project says its scores come from synthetic data. The compliance project says the registries are mocks. I would rather show that limit than hide it.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PrashantMaurya007&theme=dark&background=0f172a&border=1e293b&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=94a3b8&dates=64748b&currStreakNum=f8fafc&sideNums=f8fafc&stroke=1e293b" alt="Prashant's GitHub contribution streak" />
+</p>
 
 ---
 
 <p align="center">
   <a href="mailto:mauryaprashant0007@gmail.com">Email</a>
-  ·
-  <a href="https://github.com/PrashantMaurya007?tab=repositories">All repositories</a>
-  ·
+  &nbsp;·&nbsp;
   <a href="https://devpost.com/mauryaprashant0007">Devpost</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/PrashantMaurya007?tab=repositories">All repositories</a>
 </p>
-**PrashantMaurya007/PrashantMaurya007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
