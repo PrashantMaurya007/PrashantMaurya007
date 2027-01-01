@@ -43,5 +43,7 @@ More builds: [Excalidraw-style monorepo](https://github.com/PrashantMaurya007/Ex
   &nbsp;·&nbsp;
   <a href="https://devpost.com/mauryaprashant0007">Devpost</a>
   &nbsp;·&nbsp;
+  <a href="https://x.com/PrashantMa24735"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/PrashantMaurya007?tab=repositories">All repositories</a>
 </p>
